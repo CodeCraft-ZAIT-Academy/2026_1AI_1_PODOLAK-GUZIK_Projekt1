@@ -20,6 +20,6 @@ namespace DragRaceSimulator
         {
             InitializeComponent();
         }
-        int hello = 0;
+        int hello = 2;
     }
 }
